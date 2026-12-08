@@ -51,10 +51,16 @@ for (const page of pages) {
     assert.match(html, /href="\/work\/" aria-current="page"/, 'Work: current navigation item');
   }
   if (page === 'creations/index.html') {
-    for (const id of ['trash-bag-dispenser', 'printed-business-card', 'mario-block-lights', 'geometric-tiger', 'heygears', 'custom-shirts']) {
+    for (const id of ['portals-shop', 'hotend-swap-organizer', 'tabletop-player-station', 'trash-bag-dispenser', 'printed-business-card', 'mario-block-lights', 'geometric-tiger', 'heygears', 'custom-shirts']) {
       assert.ok(html.includes(`id="${id}"`), `Creations: ${id} section exists`);
     }
-    assert.equal((html.match(/<img src="\/assets\/creations\//g) ?? []).length, 6, 'Creations: six supplied project photos');
+    assert.equal((html.match(/<img src="\/assets\/creations\//g) ?? []).length, 8, 'Creations: eight supplied project photos');
+    const sectionIds = [...html.matchAll(/<section\b[^>]*\bid="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(sectionIds[0], 'portals-shop', 'Creations: shop is the first section after the introduction');
+    assert.ok(html.indexOf('id="portals-shop"') < html.indexOf('id="workbench"'), 'Creations: shop precedes older projects');
+    for (const destination of ['https://teleportpod.com/portals/profile/DesignsbyGreatestJakeEVR', 'https://teleportpod.com/portal/fb9f82cb-d83a-4a9d-a41a-356d329cd69d', 'https://teleportpod.com/portal/ea9922b9-d883-43d2-a369-fee6c97b98fc']) {
+      assert.ok(html.includes(`href="${destination}"`), 'Creations: verified storefront/product link');
+    }
     assert.match(html, /COMING LATER/, 'Future services retain their planned status');
     assert.match(html, /LSU pride/);
     assert.match(html, /full-color 3D/);

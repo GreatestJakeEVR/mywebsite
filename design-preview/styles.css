@@ -119,3 +119,12 @@ dialog{background:#201c27;color:var(--white);border:1px solid #b292e860;padding:
 .work-page .section-heading h1{font-size:clamp(42px,5vw,65px);line-height:1.08;letter-spacing:-.045em}
 .work-page .section-heading h1 em{font-style:normal;color:var(--purple)}
 @media(max-width:740px){.work-page .section-heading h1{font-size:42px}}
+
+/* Featured Portals shop */
+.shop-intro{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-bottom:40px}
+.shop-intro>div{max-width:640px;min-width:0}
+.shop-intro h3{font-size:24px;line-height:1.4;overflow-wrap:anywhere}
+.shop-intro p{font-size:15px;line-height:1.9;margin-top:16px}
+.shop-intro .shop-photo-note{font-size:12px;color:var(--muted)}
+.shop-intro .button{flex-shrink:0}
+@media(max-width:900px){.shop-intro{flex-direction:column;align-items:flex-start}.shop-intro .button{max-width:100%}}

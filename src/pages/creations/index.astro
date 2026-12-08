@@ -3,26 +3,46 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 ---
-<BaseLayout title="Creations · Jake DevWorks" description="Explore Jake Ardoin’s 3D prints, magnetic designs, and plans for personalized figurines and custom T-shirts.">
+<BaseLayout title="Creations · Jake DevWorks" description="Shop Jake Ardoin’s 3D-printed designs on Portals, including a hotend swap organizer and tabletop card holder, and explore more creations.">
   <SiteHeader article/>
   <main id="main">
     <section class="collection-intro wrap" aria-labelledby="creations-title">
       <div>
         <p class="eyebrow">JAKE DEVWORKS / CREATIONS</p>
         <h1 id="creations-title">Ideas you<br>can <em>hold.</em></h1>
-        <p class="collection-lead">From a first sketch to a finished piece.</p>
-        <p class="collection-description">Practical 3D prints, personal projects, and a few ideas for what comes next. This is where digital designs become things you can hold, display, and wear.</p>
-        <a class="button button-gold" href="#workbench">At the workbench <span aria-hidden="true">↓</span></a>
+        <p class="collection-lead">Original designs. Useful things. Made to order.</p>
+        <p class="collection-description">Shop my latest 3D-printed designs on Portals, then explore the personal projects and ideas behind them. From the workshop to the game table, this is where digital designs become things you can use.</p>
+        <a class="button button-gold" href="https://teleportpod.com/portals/profile/DesignsbyGreatestJakeEVR" target="_blank" rel="noopener noreferrer">Shop my designs <span aria-hidden="true">↗</span></a>
       </div>
       <nav class="creation-index" aria-label="Explore creations">
         <p class="eyebrow">DESIGN → PRINT → REFINE</p>
-        <a href="#trash-bag-dispenser"><span>01</span> Everyday problem-solving <span aria-hidden="true">↘</span></a>
-        <a href="#printed-business-card"><span>02</span> Branding you can hold <span aria-hidden="true">↘</span></a>
-        <a href="#mario-block-lights"><span>03</span> A little game-inspired glow <span aria-hidden="true">↘</span></a>
-        <a href="#geometric-tiger"><span>04</span> Purple & gold pride <span aria-hidden="true">↘</span></a>
+        <a href="#portals-shop"><span>01</span> My Portals shop <span aria-hidden="true">↘</span></a>
+        <a href="#hotend-swap-organizer"><span>02</span> A tidier hotend swap <span aria-hidden="true">↘</span></a>
+        <a href="#tabletop-player-station"><span>03</span> Your game, organized <span aria-hidden="true">↘</span></a>
+        <a href="#workbench"><span>04</span> More from the workbench <span aria-hidden="true">↘</span></a>
         <a href="#heygears"><span>05</span> Full Color 3D Creations <span aria-hidden="true">↘</span></a>
         <a href="#custom-shirts"><span>06</span> Ideas you can wear <span aria-hidden="true">↘</span></a>
       </nav>
+    </section>
+    <section class="workbench-section section" id="portals-shop" aria-labelledby="portals-shop-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">NOW OPEN / PORTALS</p><h2 id="portals-shop-title">Shop my <em>creations.</em></h2></div>
+          <p>Designed by me.<br>Made to order for you.</p>
+        </div>
+        <div class="shop-intro">
+          <div><h3>Designs by GreatestJakeEVR</h3><p>Practical prints for your home, workshop, and game table. Browse my latest designs, choose from the available colors and materials, and order a finished 3D print through my Portals shop. Portals handles the printing and shipping.</p><p class="shop-photo-note">The photos below show my own prints in use. See each listing for current options and pricing.</p></div>
+          <a class="button button-gold" href="https://teleportpod.com/portals/profile/DesignsbyGreatestJakeEVR" target="_blank" rel="noopener noreferrer">Browse my Portals shop <span aria-hidden="true">↗</span></a>
+        </div>
+        <article class="creation-showcase" id="hotend-swap-organizer" aria-labelledby="hotend-title">
+          <figure class="creation-media"><picture><source srcset="/assets/creations/x1c-hotend-swap-organizer.webp" type="image/webp"><img src="/assets/creations/x1c-hotend-swap-organizer.jpg" width="1600" height="1205" alt="Orange X1C hotend swap organizer holding two hotends, mounting screws, and an L-shaped hex key in separate compartments" loading="lazy" decoding="async"></picture><figcaption>My hotend swap organizer, shown in use.</figcaption></figure>
+          <div class="creation-copy"><p class="eyebrow">IN THE SHOP / WORKSHOP ORGANIZATION</p><h3 id="hotend-title">Hotend Swap<br><em>Organizer Tray.</em></h3><p>A one-piece organizer for Bambu Lab X1 Carbon hotend changes. Dedicated spaces for two X1C-style hotends, mounting screws, and an L-shaped hex key keep the small parts together. Sloped pockets, rounded edges, and engraved labels give everything a place.</p><p>For fully cooled hotends only. The listing includes the organizer; hotends, screws, and tools shown in the photo are not included.</p><a class="text-link" href="https://teleportpod.com/portal/fb9f82cb-d83a-4a9d-a41a-356d329cd69d" target="_blank" rel="noopener noreferrer">Shop the hotend organizer <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="creation-showcase creation-showcase-reverse" id="tabletop-player-station" aria-labelledby="player-station-title">
+          <figure class="creation-media creation-media-portrait"><picture><source srcset="/assets/creations/tabletop-player-station.webp" type="image/webp"><img src="/assets/creations/tabletop-player-station.jpg" width="1355" height="1800" alt="Red tabletop player station displaying playing cards in two raised rows, with white counters in three front wells" loading="lazy" decoding="async"></picture><figcaption>Two card rails and three token wells, put to work on game night.</figcaption></figure>
+          <div class="creation-copy"><p class="eyebrow">IN THE SHOP / TABLETOP GAMING</p><h3 id="player-station-title">Tabletop<br><em>Player Station.</em></h3><p>Keep your hand in view and your game pieces within reach. Two raised card rails display your cards, while three built-in wells separate tokens, counters, and small pieces. Sloped well fronts make them easy to pick up.</p><p>A single printed piece with no assembly required, available in different colors and materials through the shop. Cards, tokens, and other game pieces are not included.</p><a class="text-link" href="https://teleportpod.com/portal/ea9922b9-d883-43d2-a369-fee6c97b98fc" target="_blank" rel="noopener noreferrer">Shop the card holder <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
     </section>
     <section class="workbench-section section" id="workbench" aria-labelledby="workbench-title">
       <div class="wrap">

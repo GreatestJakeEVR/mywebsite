@@ -40,6 +40,13 @@ dialog{background:#201c27;color:var(--white);border:1px solid #b292e860;padding:
 .maker-mark strong{color:var(--gold);font-weight:500}
 .maker-coordinate{font-size:8px;letter-spacing:.2em;color:#a59bad;margin-top:28px}
 .workbench-section{background:#111115;border-block:1px solid var(--border)}
+.shop-intro{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-bottom:40px}
+.shop-intro>div{max-width:640px;min-width:0}
+.shop-intro h3{font-size:24px;line-height:1.4;overflow-wrap:anywhere}
+.shop-intro p{font-size:15px;line-height:1.9;margin-top:16px}
+.shop-intro .shop-photo-note{font-size:12px;color:var(--muted)}
+.shop-intro .button{flex-shrink:0}
+@media(max-width:900px){.shop-intro{flex-direction:column;align-items:flex-start}.shop-intro .button{max-width:100%}}
 .workbench-note{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:30px;border:1px solid var(--border);background:#1b1a20;padding:32px}
 .workbench-plus{color:var(--purple);font-size:46px;line-height:1}
 .workbench-note h3{font-size:25px;margin-bottom:12px}

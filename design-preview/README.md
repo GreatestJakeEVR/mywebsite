@@ -23,7 +23,7 @@ Open `http://127.0.0.1:4173`. Verify with `node --check app.js` and `node verify
 - Existing JA monogram and portrait; abstract project artwork represents the subject rather than screenshots of finished client websites.
 - About section with accurately described NASA internship, LSU instruction, and education.
 - A newly drafted introductory blog article for owner review.
-- A blog welcome page at `blog/` linking to the introductory article, and a separate `creations/` page for 3D printing work and future HeyGears creations. The collection now includes owner-supplied photos of the trash bag dispenser, printed business card, question-block light, and geometric tiger magnet, plus a personal T-shirt concept and planned figurine services. Ordering and production workflows remain unfinished.
+- A blog welcome page at `blog/` linking to the introductory article, and a separate `creations/` page featuring the owner's Portals shop before the older workbench projects. The hotend swap organizer and tabletop player station have owner-supplied photos and direct product links for ordering through Portals. The collection also includes the trash bag dispenser, printed business card, question-block light, geometric tiger magnet, a personal T-shirt concept, and planned full-color creations. Ordering for the planned services is not yet available.
 - Contact brief that opens a properly encoded email draft, with a manual copy fallback. It does not submit or send email automatically.
 
 ## Before production
