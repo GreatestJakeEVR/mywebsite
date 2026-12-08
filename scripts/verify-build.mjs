@@ -54,7 +54,9 @@ for (const page of pages) {
     for (const id of ['portals-shop', 'hotend-swap-organizer', 'tabletop-player-station', 'trash-bag-dispenser', 'printed-business-card', 'mario-block-lights', 'geometric-tiger', 'heygears', 'custom-shirts']) {
       assert.ok(html.includes(`id="${id}"`), `Creations: ${id} section exists`);
     }
-    assert.equal((html.match(/<img src="\/assets\/creations\//g) ?? []).length, 8, 'Creations: eight supplied project photos');
+    assert.equal((html.match(/<img src="\/assets\/creations\//g) ?? []).length, 9, 'Creations: eight project photos and the Portals banner');
+    assert.match(html, /class="shop-banner"[^>]*href="https:\/\/teleportpod\.com\/portals\/profile\/DesignsbyGreatestJakeEVR"/, 'Creations: banner links to the shop');
+    assert.match(html, /src="\/assets\/creations\/portals-shop-banner\.png" width="2172" height="724"/, 'Creations: uncropped banner proportions');
     const sectionIds = [...html.matchAll(/<section\b[^>]*\bid="([^"]+)"/g)].map(match => match[1]);
     assert.equal(sectionIds[0], 'portals-shop', 'Creations: shop is the first section after the introduction');
     assert.ok(html.indexOf('id="portals-shop"') < html.indexOf('id="workbench"'), 'Creations: shop precedes older projects');

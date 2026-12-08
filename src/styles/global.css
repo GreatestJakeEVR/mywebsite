@@ -41,6 +41,9 @@ dialog{background:#201c27;color:var(--white);border:1px solid #b292e860;padding:
 .maker-coordinate{font-size:8px;letter-spacing:.2em;color:#a59bad;margin-top:28px}
 .workbench-section{background:#111115;border-block:1px solid var(--border)}
 .shop-intro{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-bottom:40px}
+.shop-banner{display:block;margin-bottom:36px;border:1px solid var(--border)}
+.shop-banner img{display:block;width:100%;height:auto}
+.shop-banner:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
 .shop-intro>div{max-width:640px;min-width:0}
 .shop-intro h3{font-size:24px;line-height:1.4;overflow-wrap:anywhere}
 .shop-intro p{font-size:15px;line-height:1.9;margin-top:16px}
